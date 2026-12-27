@@ -1,8 +1,10 @@
 # Gestionnaire de plugiciels
 
-Plugiciel SolidCraft.
+![Gestionnaire de plugiciels](couverture.png)
 
 Panneau en bas à gauche. Un clic ouvre le plugiciel. Un clic droit sur son nom affiche sa version.
+
+L'image montre la liste : un clic sur un nom ouvre ce plugiciel.
 
 Version actuelle : 0.13.0
 

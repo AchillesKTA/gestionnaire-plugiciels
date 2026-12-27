@@ -1,25 +1,29 @@
 {
-    "schema":  1,
-    "id":  "gestionnaire-plugiciels",
-    "name":  "Gestionnaire de plugiciels",
-    "kind":  "plugin",
-    "version":  "0.13.0",
-    "licence":  "MIT",
-    "min_app_version":  "0.72.0",
-    "summary":  "Panneau en bas à gauche. Un clic ouvre le plugiciel. Un clic droit sur son nom affiche sa version.",
-    "description":  "README.md",
-    "category":  "productivity",
-    "tags":  [
-                 "plugiciels",
-                 "panneau"
-             ],
-    "permissions":  [
-                        "commands:storage"
-                    ],
-    "files":  [
-                  {
-                      "path":  "gestionnaire-plugiciels-0.13.0.zip",
-                      "role":  "package"
-                  }
-              ]
+  "schema": 1,
+  "id": "gestionnaire-plugiciels",
+  "name": "Gestionnaire de plugiciels",
+  "kind": "plugin",
+  "version": "0.13.0",
+  "licence": "MIT",
+  "min_app_version": "0.72.0",
+  "summary": "Panneau en bas à gauche. Un clic ouvre le plugiciel. Un clic droit sur son nom affiche sa version.",
+  "description": "README.md",
+  "category": "productivity",
+  "tags": [
+    "plugiciels",
+    "panneau"
+  ],
+  "permissions": [
+    "commands:storage"
+  ],
+  "files": [
+    {
+      "path": "gestionnaire-plugiciels-0.13.0.zip",
+      "role": "package"
+    },
+    {
+      "path": "couverture.png",
+      "role": "image"
+    }
+  ]
 }
